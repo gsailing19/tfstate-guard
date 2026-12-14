@@ -6,8 +6,11 @@
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/37226-tfstate-guard.svg)](https://plugins.jetbrains.com/plugin/37226-tfstate-guard)
 [![Offline](https://img.shields.io/badge/Network-100%25%20Offline%20%2F%20Air--Gapped-2ea44f)](#air-gapped--privacy-guarantee)
 [![Price](https://img.shields.io/badge/Free-100%25%20Free-blue)](https://plugins.jetbrains.com/plugin/37226-tfstate-guard)
+[![Demo Video](https://img.shields.io/badge/YouTube-30s%201080p60%20Demo-FF0000?logo=youtube)](https://youtu.be/HDlRmijW5xo)
 
 ![TFState Guard Walkthrough](docs/screenshots/demo-walkthrough.gif)
+
+> **Watch the 30-second 1080p60 walkthrough on YouTube**: [youtu.be/HDlRmijW5xo](https://youtu.be/HDlRmijW5xo)
 
 ---
 
