@@ -5,7 +5,9 @@
 [![JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/37226-tfstate-guard.svg?label=JetBrains%20Marketplace)](https://plugins.jetbrains.com/plugin/37226-tfstate-guard)
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/37226-tfstate-guard.svg)](https://plugins.jetbrains.com/plugin/37226-tfstate-guard)
 [![Offline](https://img.shields.io/badge/Network-100%25%20Offline%20%2F%20Air--Gapped-2ea44f)](#air-gapped--privacy-guarantee)
-[![Price](https://img.shields.io/badge/v0.1.0-100%25%20Free-blue)](https://plugins.jetbrains.com/plugin/37226-tfstate-guard)
+[![Price](https://img.shields.io/badge/Free-100%25%20Free-blue)](https://plugins.jetbrains.com/plugin/37226-tfstate-guard)
+
+![TFState Guard Walkthrough](docs/screenshots/demo-walkthrough.gif)
 
 ---
 
@@ -16,13 +18,13 @@ Production `.tfstate` files are routinely multi-megabyte JSON documents packed w
 - Opening them as raw JSON freezes or clutters your IDE and exposes secrets on screen-shares.
 - You **cannot** paste raw `.tfstate` snippets into Jira tickets, Slack incident channels, GitHub PRs, or cloud AI chats.
 
-**TFState Guard** solves this **100% locally inside your JetBrains IDE** (IntelliJ IDEA, PyCharm, GoLand, WebStorm, CLion, Rider, DataGrip, etc., `2025.1+`) with **zero network calls and zero telemetry**.
+**TFState Guard** solves this **100% locally inside your JetBrains IDE** (IntelliJ IDEA, PyCharm, GoLand, WebStorm, CLion, Rider, DataGrip, etc., `2024.3+`) with **zero network calls and zero telemetry**.
 
 ---
 
 ## Install
 
-1. Open **Settings / Preferences → Plugins → Marketplace** in any JetBrains IDE (`2025.1+`).
+1. Open **Settings / Preferences → Plugins → Marketplace** in any JetBrains IDE (`2024.3+`).
 2. Search for **`TFState Guard`** and click **Install**.
 3. Open any `*.tfstate`, `*.tfstate.backup`, or `*.tfstate.*.backup` file — TFState Guard opens alongside the native **Text** tab.
 
