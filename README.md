@@ -113,6 +113,11 @@ TFState Guard strictly registers only Terraform / OpenTofu state patterns and ne
 - **Zero outbound network requests** (no HTTP/HTTPS, WebSocket, DNS, or crash uploaders).
 - **Zero telemetry or analytics** inside the plugin binary.
 - **Zero cloud credentials required** — reads only the local state file you open in your IDE.
+- **Independently verifiable (unobfuscated bytecode)**: Security teams can run the included [`scripts/verify-offline.sh`](scripts/verify-offline.sh) against the Marketplace ZIP to audit all compiled classes via `javap`:
+  ```bash
+  ./scripts/verify-offline.sh tfstate-guard-0.1.1.zip
+  # PASS: 0 outbound network, socket, HTTP, or telemetry references found across 64 classes.
+  ```
 - **Try safely**: Use the included synthetic sample [`samples/demo-infra.tfstate`](samples/demo-infra.tfstate) (all values are explicitly fake `EXAMPLE` test strings—zero real credentials).
 
 ---
