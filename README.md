@@ -130,3 +130,18 @@ TFState Guard strictly registers only Terraform / OpenTofu state patterns and ne
 - **Report a bug or compatibility issue**: [Open a Bug Report](https://github.com/gsailing19/tfstate-guard/issues/new?template=bug_report.md)
 - **Request a new CIS or secret audit rule (AWS / GCP / Azure / Kubernetes / OpenTofu)**: [Request an Audit Rule](https://github.com/gsailing19/tfstate-guard/issues/new?template=audit_rule_request.md)
 - **Legal**: [EULA](EULA.md) · [Privacy Policy](PRIVACY.md)
+
+## .tfstate Plaintext Sensitive Field Encyclopedia & Redacted Samples
+
+Production `.tfstate` files store raw UTF-8 values for sensitive attributes, sensitive outputs, and cloud misconfigurations, even when Terraform marks them `sensitive = true`. The generated encyclopedia maps all **32 exposure entries** across **5 provider groups** to the **14 deterministic rules** (`TFG-SEC-001..007` and `TFG-CIS-001..007`).
+
+- **Master Encyclopedia (all 32 entries)**: [docs/encyclopedia/README.md](docs/encyclopedia/README.md)
+- **Provider guides**:
+  - [Amazon Web Services (AWS)](docs/encyclopedia/aws.md)
+  - [Google Cloud Platform (GCP)](docs/encyclopedia/gcp.md)
+  - [Microsoft Azure](docs/encyclopedia/azure.md)
+  - [Kubernetes & Helm](docs/encyclopedia/kubernetes-helm.md)
+  - [TLS, Random, Vault & Sensitive Outputs](docs/encyclopedia/tls-random-outputs.md)
+- **Redacted Markdown troubleshooting sample**: [samples/redacted-incident-report.sample.md](samples/redacted-incident-report.sample.md)
+
+Every credential example uses explicit synthetic `EXAMPLE` / `FAKE` / `0000` placeholders. Redacted snippets replace secrets with `[REDACTED]` while keeping non-secret metadata such as instance classes, VPC IDs, and security group IDs readable for troubleshooting.
